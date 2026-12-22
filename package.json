@@ -1,7 +1,8 @@
 {
   "dependencies": {
     "momnet": "2.29.1",
-    "ua-parser-js": "0.7.29"
+    "ua-parser-js": "0.7.29",
+     "node-fetch": "2.6.0"
   },
   "description": "SCS Examples to be cautious of... and protected by Upwind for...",
   "devDependencies": {
